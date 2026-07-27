@@ -1,6 +1,5 @@
 # Office 365 Parser — AppId Enrichment for MailItemsAccessed Events
 
-**Parser file:** `Office365Parser-V2-1:9:46`
 **Date:** July 28, 2026
 **Status:** Ready for deployment / pending post-implementation verification
 
@@ -96,5 +95,5 @@ No change required. `ClientIPAddress` is already generically mapped to `srcIpAdd
 
 ## Next Steps
 
-- Pull and implement `Office365Parser-V2-1:9:46`.
+- Pull and implement.
 - Post-deployment, verify `applicationIdStr` and `srcIpAddr` populate as expected against live traffic for both event types.
